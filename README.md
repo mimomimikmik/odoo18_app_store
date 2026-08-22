@@ -78,7 +78,7 @@ Butuh modul Odoo kustom untuk bisnis Anda? Saya siap membantu!
 
 ## 📄 Lisensi
 
-Semua modul dalam repositori ini dilisensikan di bawah **LGPL-3**, kecuali disebutkan lain.
+Semua modul dalam repositori ini dilisensikan di bawah **OPL-1**, kecuali disebutkan lain.
 
 ---
 
